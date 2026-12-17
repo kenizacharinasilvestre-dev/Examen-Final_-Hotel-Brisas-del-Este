@@ -42,7 +42,7 @@ Sistema de reservas para el Hotel Brisas del Este, desarrollado en C# con Window
 
 ### 1. Estado inicial
 
-![Formulario inicial](Capturas/01-Formulario-Inicial.png)
+![Formulario inicial](Capturas/01-Formulario-Inicial.jpeg)
 
 ### 2. Cálculo realizado
 
@@ -50,7 +50,7 @@ Sistema de reservas para el Hotel Brisas del Este, desarrollado en C# con Window
 
 ### 3. Mensaje de validación
 
-![Mensaje de validación](Capturas/03-Validacion.png)
+![Mensaje de validación](Capturas/03-Validacion.jpeg)
 
 ### 4. Reservas e ingresos acumulados
 
@@ -58,4 +58,4 @@ Sistema de reservas para el Hotel Brisas del Este, desarrollado en C# con Window
 
 ### 5. Mensaje de alerta
 
-![Mensaje de alerta](Capturas/05-Mensaje-de-Alerta.png)
+![Mensaje de alerta](Capturas/05-Mensaje-de-Alerta.jpeg)
