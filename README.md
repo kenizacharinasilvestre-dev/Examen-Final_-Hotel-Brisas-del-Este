@@ -55,3 +55,7 @@ Sistema de reservas para el Hotel Brisas del Este, desarrollado en C# con Window
 ### 4. Reservas e ingresos acumulados
 
 ![Reservas e ingresos](Capturas/04-Reservas-Acumuladas.png)
+
+### 5. Mensaje de alerta
+
+![Mensaje de alerta](Capturas/05-Mensaje-de-Alerta.png)
